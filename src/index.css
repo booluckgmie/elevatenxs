@@ -149,5 +149,10 @@
 }
 
 /* Let the 3D background show through page sections */
-.scene-on section.bg-background { background-color: hsl(var(--background) / 0.55); }
-.scene-on section.bg-secondary { background-color: hsl(var(--secondary) / 0.6); }
+.scene-on section.bg-background { background-color: hsl(var(--background) / 0.4); }
+.scene-on section.bg-secondary { background-color: hsl(var(--secondary) / 0.45); }
+.scene-on main .bg-card {
+  background-color: hsl(var(--card) / 0.45);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+}
