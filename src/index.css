@@ -147,3 +147,7 @@
     background: hsl(var(--card) / 0.8);
   }
 }
+
+/* Let the 3D background show through page sections */
+.scene-on section.bg-background { background-color: hsl(var(--background) / 0.55); }
+.scene-on section.bg-secondary { background-color: hsl(var(--secondary) / 0.6); }
