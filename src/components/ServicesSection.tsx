@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { motion } from "framer-motion";
-import { FileCheck, Handshake, Globe2, ArrowRight } from "lucide-react";
+import { FileCheck, Handshake, Globe2, Radar, ArrowRight } from "lucide-react";
 
 const services = [
   {
@@ -26,6 +26,13 @@ const services = [
     descKey: "services.expansion.desc",
     ctaKey: "services.expansion.cta",
   },
+  {
+    icon: Radar,
+    titleKey: "services.intelligence.title",
+    taglineKey: "services.intelligence.tagline",
+    descKey: "services.intelligence.descHome",
+    ctaKey: "services.intelligence.homeCta",
+  },
 ];
 
 const ServicesSection = () => {
@@ -47,7 +54,7 @@ const ServicesSection = () => {
           <div className="w-16 h-1 bg-purple-teal-gradient mx-auto rounded-full" />
         </motion.div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-5 sm:gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-8">
           {services.map((service, i) => (
             <motion.div
               key={service.titleKey}

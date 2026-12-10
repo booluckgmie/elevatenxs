@@ -67,6 +67,24 @@ const translations: Record<string, Record<Language, string>> = {
     ms: "Permudahkan kemasukan pasaran anda ke Timur Tengah dengan perkhidmatan nasihat kami, membimbing anda melalui pendaftaran vendor dan memastikan anda bersedia untuk projek minyak dan gas berskala besar.",
   },
   "services.expansion.cta": { en: "Start Expanding Today", ms: "Mula Berkembang Hari Ini" },
+
+  "services.intelligence.title": { en: "OGSE Intelligence System", ms: "Sistem Perisikan OGSE" },
+  "services.intelligence.tagline": { en: "Know Before Others Do", ms: "Tahu Sebelum Orang Lain" },
+  "services.intelligence.descHome": {
+    en: "Your market moves daily. Tender releases, regulatory shifts, competitor signals — most companies find out too late. Our intelligence system monitors everything automatically, so your team acts on insight, not assumption.",
+    ms: "Pasaran anda bergerak setiap hari. Pengeluaran tender, perubahan peraturan, isyarat pesaing — kebanyakan syarikat mengetahuinya terlalu lewat. Sistem perisikan kami memantau semuanya secara automatik, supaya pasukan anda bertindak berdasarkan wawasan, bukan andaian.",
+  },
+  "services.intelligence.desc": {
+    en: "Your competitors are not smarter — they just have better systems. We build and run your market intelligence infrastructure, so your team spends time deciding, not searching.",
+    ms: "Pesaing anda tidak lebih bijak — mereka cuma mempunyai sistem yang lebih baik. Kami membina dan mengendalikan infrastruktur perisikan pasaran anda, supaya pasukan anda meluangkan masa membuat keputusan, bukan mencari maklumat.",
+  },
+  "services.intelligence.homeCta": { en: "Activate Your Intelligence", ms: "Aktifkan Perisikan Anda" },
+  "services.intelligence.cta": { en: "Build Your Intelligence System", ms: "Bina Sistem Perisikan Anda" },
+  "services.intelligence.approach": { en: "Our approach:", ms: "Pendekatan kami:" },
+  "services.intelligence.item1": { en: "System designed around your target markets and service scope", ms: "Sistem direka berdasarkan pasaran sasaran dan skop perkhidmatan anda" },
+  "services.intelligence.item2": { en: "Integrated with your existing licensing and partnership strategy", ms: "Disepadukan dengan strategi pelesenan dan perkongsian sedia ada anda" },
+  "services.intelligence.item3": { en: "Delivered as a live dashboard, not static reports", ms: "Disampaikan sebagai papan pemuka langsung, bukan laporan statik" },
+  "services.intelligence.item4": { en: "Ongoing subscription — intelligence that compounds over time", ms: "Langganan berterusan — perisikan yang terkumpul dari semasa ke semasa" },
   "services.expansion.operators": { en: "Operators we cover:", ms: "Pengendali yang kami liputi:" },
 
   // Leading Statement
@@ -84,6 +102,8 @@ const translations: Record<string, Record<Language, string>> = {
   "leading.riskManagedDesc": { en: "Proven frameworks that minimize risk and maximize value", ms: "Rangka kerja terbukti yang meminimumkan risiko dan memaksimumkan nilai" },
   "leading.valueOptimization": { en: "Value Optimization", ms: "Pengoptimuman Nilai" },
   "leading.valueOptimizationDesc": { en: "Maximizing returns across your entire portfolio", ms: "Memaksimumkan pulangan di seluruh portfolio anda" },
+  "leading.intelligenceDriven": { en: "Intelligence-Driven", ms: "Dipacu Perisikan" },
+  "leading.intelligenceDrivenDesc": { en: "Real-time market radar that turns complexity into your competitive advantage", ms: "Radar pasaran masa nyata yang menukar kerumitan menjadi kelebihan daya saing anda" },
 
   // About
   "about.headline": { en: "Strategic Advisory for OGSE Companies", ms: "Nasihat Strategik untuk Syarikat OGSE" },
@@ -169,6 +189,18 @@ const translations: Record<string, Record<Language, string>> = {
   "cases.3.result": {
     en: "Completed vendor registration in 2 countries within 6 months. Client secured their first international project worth USD 8M.",
     ms: "Pendaftaran vendor selesai di 2 negara dalam 6 bulan. Pelanggan memperoleh projek antarabangsa pertama bernilai USD 8J.",
+  },
+  "cases.4.challenge": {
+    en: "A licensed, compliant OGSE company was consistently losing tenders to faster-moving competitors. Their team spent significant hours weekly manually tracking opportunities, regulatory updates, and market movements — often finding out too late.",
+    ms: "Sebuah syarikat OGSE yang berlesen dan patuh sentiasa kehilangan tender kepada pesaing yang bergerak lebih pantas. Pasukan mereka menghabiskan banyak jam setiap minggu menjejak peluang, kemas kini peraturan, dan pergerakan pasaran secara manual — selalunya mengetahuinya terlalu lewat.",
+  },
+  "cases.4.solution": {
+    en: "Elevate Nexus designed and deployed an OGSE Intelligence System — automating tender monitoring, regulatory alerts, and competitor tracking into a single live dashboard tailored to their service scope and target operators.",
+    ms: "Elevate Nexus mereka bentuk dan melaksanakan Sistem Perisikan OGSE — mengautomasikan pemantauan tender, amaran peraturan, dan penjejakan pesaing ke dalam satu papan pemuka langsung yang disesuaikan dengan skop perkhidmatan dan pengendali sasaran mereka.",
+  },
+  "cases.4.result": {
+    en: "Reduced market monitoring effort by 70%. Client identified and responded to 3 high-fit tender opportunities within the first 60 days — previously missed due to timing gaps.",
+    ms: "Mengurangkan usaha pemantauan pasaran sebanyak 70%. Pelanggan mengenal pasti dan bertindak balas terhadap 3 peluang tender yang sangat sesuai dalam tempoh 60 hari pertama — sebelum ini terlepas akibat jurang masa.",
   },
 
   // Footer

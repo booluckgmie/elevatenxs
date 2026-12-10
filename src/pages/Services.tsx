@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { motion } from "framer-motion";
-import { FileCheck, Handshake, Globe2, ArrowRight, CheckCircle } from "lucide-react";
+import { FileCheck, Handshake, Globe2, Radar, ArrowRight, CheckCircle } from "lucide-react";
 import expansionImage from "@/assets/middle-east-expansion.jpg";
 
 const operators = [
@@ -31,6 +31,13 @@ const partnershipItems = [
   "services.partnership.item3",
   "services.partnership.item4",
   "services.partnership.item5",
+];
+
+const intelligenceItems = [
+  "services.intelligence.item1",
+  "services.intelligence.item2",
+  "services.intelligence.item3",
+  "services.intelligence.item4",
 ];
 
 const Services = () => {
@@ -247,6 +254,64 @@ const Services = () => {
                 </motion.div>
               ))}
             </div>
+          </motion.div>
+        </div>
+      </section>
+
+      {/* Intelligence */}
+      <section id="intelligence" className="py-16 sm:py-24 bg-secondary">
+        <div className="container mx-auto px-5 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+          <motion.div
+            initial={{ opacity: 0, x: -20 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+            className="order-2 lg:order-1 group bg-card rounded-2xl p-6 sm:p-10 border border-border hover:shadow-xl hover:shadow-accent/10 hover:border-accent/20 transition-all duration-300"
+          >
+            <h3 className="font-heading font-semibold text-foreground mb-5 sm:mb-6 group-hover:text-accent transition-colors duration-300">
+              {t("services.intelligence.approach")}
+            </h3>
+            {intelligenceItems.map((key, i) => (
+              <motion.div
+                key={key}
+                initial={{ opacity: 0, x: 10 }}
+                whileInView={{ opacity: 1, x: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: i * 0.05 }}
+                className="group/item flex items-center gap-3 mb-3 sm:mb-4 p-2 rounded-lg hover:bg-accent/5 transition-all duration-300"
+              >
+                <div className="h-5 w-5 rounded-full bg-accent/10 flex items-center justify-center group-hover/item:scale-110 transition-transform duration-300">
+                  <CheckCircle className="h-5 w-5 text-accent group-hover/item:scale-125 transition-transform duration-300" />
+                </div>
+                <span className="text-muted-foreground text-sm group-hover/item:text-foreground/80 transition-colors duration-300">
+                  {t(key)}
+                </span>
+              </motion.div>
+            ))}
+          </motion.div>
+
+          <motion.div
+            initial={{ opacity: 0, x: 20 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+            className="order-1 lg:order-2"
+          >
+            <div className="h-12 w-12 sm:h-14 sm:w-14 rounded-xl bg-accent/10 flex items-center justify-center mb-5 sm:mb-6 group hover:scale-110 hover:bg-accent/20 transition-all duration-300">
+              <Radar className="h-6 w-6 sm:h-7 sm:w-7 text-accent group-hover:scale-125 transition-transform duration-300" />
+            </div>
+            <p className="text-accent font-semibold text-sm mb-2">{t("services.intelligence.tagline")}</p>
+            <h2 className="font-heading text-xl sm:text-2xl lg:text-3xl font-bold text-foreground mb-4">{t("services.intelligence.title")}</h2>
+            <p className="text-muted-foreground leading-relaxed mb-6 sm:mb-8 text-sm sm:text-base">{t("services.intelligence.desc")}</p>
+            <Link to="/contact">
+              <Button className="group relative bg-purple-teal-gradient text-white font-semibold hover:opacity-90 w-full sm:w-auto overflow-hidden">
+                <span className="relative z-10 flex items-center">
+                  {t("services.intelligence.cta")}
+                  <ArrowRight className="ml-2 h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
+                </span>
+                <div className="absolute inset-0 bg-gradient-to-r from-accent/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+              </Button>
+            </Link>
           </motion.div>
         </div>
       </section>

@@ -1,11 +1,12 @@
 import { useLanguage } from "@/contexts/LanguageContext";
 import { motion } from "framer-motion";
-import { TrendingUp, Shield, Globe2 } from "lucide-react";
+import { TrendingUp, Shield, Globe2, Radar } from "lucide-react";
 
 const caseStudies = [
   { icon: Shield, num: 1 },
   { icon: TrendingUp, num: 2 },
   { icon: Globe2, num: 3 },
+  { icon: Radar, num: 4 },
 ];
 
 const CaseStudies = () => {

@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { motion } from "framer-motion";
-import { ArrowRight, BarChart3, Target, Shield } from "lucide-react";
+import { ArrowRight, BarChart3, Target, Shield, Radar } from "lucide-react";
 
 const LeadingStatement = () => {
   const { t } = useLanguage();
@@ -12,6 +12,7 @@ const LeadingStatement = () => {
     { icon: Target, labelKey: "leading.resultsFocused", descKey: "leading.resultsFocusedDesc" },
     { icon: Shield, labelKey: "leading.riskManaged", descKey: "leading.riskManagedDesc" },
     { icon: BarChart3, labelKey: "leading.valueOptimization", descKey: "leading.valueOptimizationDesc" },
+    { icon: Radar, labelKey: "leading.intelligenceDriven", descKey: "leading.intelligenceDrivenDesc" },
   ];
 
   return (
@@ -57,7 +58,7 @@ const LeadingStatement = () => {
             {cards.map((item, i) => (
               <div
                 key={i}
-                className="group relative rounded-xl border border-border bg-card p-4 sm:p-6 overflow-hidden transition-all duration-300 hover:scale-[1.03] hover:-translate-y-1 hover:shadow-2xl hover:shadow-accent/20 hover:border-accent/30"
+                className="group relative last:col-span-2 rounded-xl border border-border bg-card p-4 sm:p-6 overflow-hidden transition-all duration-300 hover:scale-[1.03] hover:-translate-y-1 hover:shadow-2xl hover:shadow-accent/20 hover:border-accent/30"
               >
                 {/* Gradient Background on Hover */}
                 <div className="absolute inset-0 bg-gradient-to-br from-accent/0 via-accent/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
