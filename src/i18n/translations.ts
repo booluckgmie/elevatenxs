@@ -142,6 +142,7 @@ const translations: Record<string, Record<Language, string>> = {
   "contact.send": { en: "Send Message", ms: "Hantar Mesej" },
   "contact.sent": { en: "Message sent! We'll be in touch.", ms: "Mesej dihantar! Kami akan menghubungi anda." },
   "contact.directTitle": { en: "Get in Touch Directly", ms: "Hubungi Kami Secara Langsung" },
+  "contact.error": { en: "Could not send your message. Please try again or email us directly.", ms: "Mesej tidak dapat dihantar. Sila cuba lagi atau e-mel kami terus." },
   "contact.requiredFields": { en: "Please fill in all required fields", ms: "Sila isi semua ruangan yang diperlukan" },
 
   // Case Studies

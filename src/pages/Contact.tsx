@@ -11,16 +11,31 @@ const Contact = () => {
   const { t } = useLanguage();
   const { toast } = useToast();
   const [submitted, setSubmitted] = useState(false);
-  const [form, setForm] = useState({ name: "", email: "", company: "", message: "" });
+  const [sending, setSending] = useState(false);
+  const [form, setForm] = useState({ name: "", email: "", company: "", message: "", website: "" });
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    if (sending) return;
     if (!form.name.trim() || !form.email.trim() || !form.message.trim()) {
       toast({ title: t("contact.requiredFields"), variant: "destructive" });
       return;
     }
-    setSubmitted(true);
-    toast({ title: t("contact.sent") });
+    setSending(true);
+    try {
+      const res = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(form),
+      });
+      if (!res.ok) throw new Error(String(res.status));
+      setSubmitted(true);
+      toast({ title: t("contact.sent") });
+    } catch {
+      toast({ title: t("contact.error"), variant: "destructive" });
+    } finally {
+      setSending(false);
+    }
   };
 
   return (
@@ -71,6 +86,17 @@ const Contact = () => {
               </motion.div>
             ) : (
               <form onSubmit={handleSubmit} className="space-y-6">
+                {/* Honeypot: hidden from people, filled in by bots */}
+                <input
+                  type="text"
+                  name="website"
+                  value={form.website}
+                  onChange={(e) => setForm({ ...form, website: e.target.value })}
+                  tabIndex={-1}
+                  autoComplete="off"
+                  aria-hidden="true"
+                  className="hidden"
+                />
                 {/* Name Field */}
                 <motion.div
                   initial={{ opacity: 0, y: 10 }}
@@ -178,6 +204,7 @@ const Contact = () => {
                   <Button 
                     type="submit" 
                     size="lg" 
+                    disabled={sending}
                     className="group relative w-full bg-purple-teal-gradient text-white font-heading font-semibold hover:opacity-90 overflow-hidden"
                   >
                     <span className="relative z-10 flex items-center">
