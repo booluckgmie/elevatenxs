@@ -2,7 +2,7 @@
 // through Google Workspace SMTP (no third-party email platform).
 //
 // Env vars (Vercel project settings, Production):
-//   GMAIL_USER          required, the Workspace mailbox that sends, e.g. admin@elevatenxs.com
+//   GMAIL_USER          required, the Workspace mailbox that sends, e.g. one of the team mailboxes
 //   GMAIL_APP_PASSWORD  required, an app password created for that mailbox
 //   CONTACT_TO          optional, comma-separated; overrides the default recipients below
 import nodemailer from "nodemailer";
@@ -11,7 +11,7 @@ const DEFAULT_TO = [
   "farizzulsarifin@elevatenxs.com",
   "khairulanwar@elevatenxs.com",
   "najmi@elevatenxs.com",
-  "admin@elevatenxs.com",
+  "adilashaf@elevatenxs.com",
 ];
 
 const esc = (s) =>
