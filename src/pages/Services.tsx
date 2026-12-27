@@ -21,7 +21,6 @@ const licensingItems = [
   "services.licensing.item1",
   "services.licensing.item2",
   "services.licensing.item3",
-  "services.licensing.item4",
   "services.licensing.item5",
 ];
 

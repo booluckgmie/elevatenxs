@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { Mail, Phone } from "lucide-react";
+import { Mail } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 import logo from "@/assets/elevatenexuslogo.png";
 
@@ -43,41 +43,14 @@ const Footer = () => {
           {/* Contact */}
           <div>
             <h4 className="font-heading font-semibold text-sm mb-3">{t("footer.contact")}</h4>
-            <div className="space-y-3">
-              <div className="space-y-1">
-                <p className="font-medium text-primary-foreground text-sm">Farizzul</p>
-                <div className="flex flex-col gap-1">
-                  <a 
-                    href="tel:+60138444812" 
-                    className="flex items-center gap-1.5 text-xs text-primary-foreground/70 hover:text-accent transition-colors"
-                  >
-                    <Phone className="h-3 w-3" /> 013-844 4812
-                  </a>
-                  <a 
-                    href="mailto:farizzulsarifin@elevatenxs.com" 
-                    className="flex items-center gap-1.5 text-xs text-primary-foreground/70 hover:text-accent transition-colors"
-                  >
-                    <Mail className="h-3 w-3" /> farizzulsarifin@elevatenxs.com
-                  </a>
-                </div>
-              </div>
-              <div className="space-y-1">
-                <p className="font-medium text-primary-foreground text-sm">Khairulanwar</p>
-                <div className="flex flex-col gap-1">
-                  <a 
-                    href="tel:+60135135617" 
-                    className="flex items-center gap-1.5 text-xs text-primary-foreground/70 hover:text-accent transition-colors"
-                  >
-                    <Phone className="h-3 w-3" /> 013-513 5617
-                  </a>
-                  <a 
-                    href="mailto:khairulanwar@elevatenxs.com" 
-                    className="flex items-center gap-1.5 text-xs text-primary-foreground/70 hover:text-accent transition-colors"
-                  >
-                    <Mail className="h-3 w-3" /> khairulanwar@elevatenxs.com
-                  </a>
-                </div>
-              </div>
+            <div className="space-y-1">
+              <p className="font-medium text-primary-foreground text-sm">{t("contact.customerSupport")}</p>
+              <a 
+                href="mailto:info@elevatenxs.com" 
+                className="flex items-center gap-1.5 text-xs text-primary-foreground/70 hover:text-accent transition-colors"
+              >
+                <Mail className="h-3 w-3" /> info@elevatenxs.com
+              </a>
             </div>
           </div>
         </div>

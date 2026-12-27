@@ -14,8 +14,8 @@ const translations: Record<string, Record<Language, string>> = {
     ms: "Transformasikan Perniagaan Anda dengan Pelesenan Terkini, Pengembangan Pasaran & Nasihat Strategik",
   },
   "hero.subheadline": {
-    en: "Elevate Nexus Solutions provides expert consultancy for Oil & Gas Service Engineering (OGSE) companies. Leverage our insights into licensing readiness, joint venture advisory, and Middle East market expansion to stay ahead.",
-    ms: "Elevate Nexus Solutions menyediakan perundingan pakar untuk syarikat Kejuruteraan Perkhidmatan Minyak & Gas (OGSE). Manfaatkan wawasan kami dalam kesediaan pelesenan, nasihat usaha sama, dan pengembangan pasaran Timur Tengah.",
+    en: "Elevate Nexus Solutions provides expert consultancy for Oil & Gas Service Engineering (OGSE) companies. Leverage our insights into licensing readiness, partnership advisory, and Middle East market expansion to stay ahead.",
+    ms: "Elevate Nexus Solutions menyediakan perundingan pakar untuk syarikat Kejuruteraan Perkhidmatan Minyak & Gas (OGSE). Manfaatkan wawasan kami dalam kesediaan pelesenan, nasihat perkongsian, dan pengembangan pasaran Timur Tengah.",
   },
   "hero.cta": {
     en: "Get Started with a Free Consultation",
@@ -35,29 +35,28 @@ const translations: Record<string, Record<Language, string>> = {
     ms: "Elevate Nexus memastikan pelesenan syarikat anda sentiasa dalam keadaan terbaik dengan pemantauan berterusan dan nasihat proaktif. Pastikan perniagaan anda sentiasa bersedia untuk tender.",
   },
   "services.licensing.detail": {
-    en: "Like global consultancies, Elevate Nexus ensures your licensing readiness is always monitored and future-proofed, so you stay on top of industry shifts and regulatory changes like CPTPP and SWEC restructuring.",
-    ms: "Seperti firma perundingan global, Elevate Nexus memastikan kesediaan pelesenan anda sentiasa dipantau dan dikalis masa depan, supaya anda sentiasa mengikuti perubahan industri dan peraturan seperti CPTPP dan penstrukturan semula SWEC.",
+    en: "Like global consultancies, Elevate Nexus ensures your licensing readiness is always monitored and future-proofed, so you stay on top of industry shifts and regulatory changes.",
+    ms: "Seperti firma perundingan global, Elevate Nexus memastikan kesediaan pelesenan anda sentiasa dipantau dan dikalis masa depan, supaya anda sentiasa mengikuti perubahan industri dan peraturan.",
   },
   "services.licensing.cta": { en: "Request Licensing Support", ms: "Mohon Sokongan Pelesenan" },
   "services.licensing.included": { en: "What's included:", ms: "Apa yang termasuk:" },
   "services.licensing.item1": { en: "Continuous licensing monitoring", ms: "Pemantauan pelesenan berterusan" },
   "services.licensing.item2": { en: "Regulatory compliance advisory", ms: "Nasihat pematuhan peraturan" },
   "services.licensing.item3": { en: "Tender readiness preparation", ms: "Penyediaan kesediaan tender" },
-  "services.licensing.item4": { en: "CPTPP & SWEC guidance", ms: "Panduan CPTPP & SWEC" },
   "services.licensing.item5": { en: "Proactive risk identification", ms: "Pengenalpastian risiko proaktif" },
 
   "services.partnership.title": { en: "Strategic Partnership Advisory", ms: "Nasihat Perkongsian Strategik" },
   "services.partnership.tagline": { en: "Maximize Value, Minimize Risk", ms: "Maksimumkan Nilai, Minimumkan Risiko" },
   "services.partnership.desc": {
-    en: "Our expert advisory guides you through the complexities of joint ventures, ensuring a robust, risk-managed strategy aligned with your long-term goals.",
-    ms: "Nasihat pakar kami membimbing anda melalui kerumitan usaha sama, memastikan strategi yang kukuh dan selaras dengan matlamat jangka panjang anda.",
+    en: "Our expert advisory guides you through the complexities of partnerships, ensuring a robust, risk-managed strategy aligned with your long-term goals.",
+    ms: "Nasihat pakar kami membimbing anda melalui kerumitan perkongsian, memastikan strategi yang kukuh dan selaras dengan matlamat jangka panjang anda.",
   },
   "services.partnership.cta": { en: "Start Building Partnerships", ms: "Mula Membina Perkongsian" },
   "services.partnership.approach": { en: "Our approach:", ms: "Pendekatan kami:" },
-  "services.partnership.item1": { en: "Joint venture landscape analysis", ms: "Analisis landskap usaha sama" },
+  "services.partnership.item1": { en: "Partnership landscape analysis", ms: "Analisis landskap perkongsian" },
   "services.partnership.item2": { en: "Risk-managed strategy development", ms: "Pembangunan strategi terurus risiko" },
   "services.partnership.item3": { en: "Partner identification & vetting", ms: "Pengenalpastian & penyaringan rakan kongsi" },
-  "services.partnership.item4": { en: "Regional mandate compliance (Sabah)", ms: "Pematuhan mandat wilayah (Sabah)" },
+  "services.partnership.item4": { en: "Governance compliance", ms: "Pematuhan tadbir urus" },
   "services.partnership.item5": { en: "Long-term partnership structuring", ms: "Penstrukturan perkongsian jangka panjang" },
 
   "services.expansion.title": { en: "Middle East & International Market Expansion", ms: "Pengembangan Pasaran Timur Tengah & Antarabangsa" },
@@ -139,6 +138,7 @@ const translations: Record<string, Record<Language, string>> = {
   "contact.email": { en: "Email", ms: "E-mel" },
   "contact.company": { en: "Company Name", ms: "Nama Syarikat" },
   "contact.message": { en: "Message", ms: "Mesej" },
+  "contact.customerSupport": { en: "Customer Support", ms: "Sokongan Pelanggan" },
   "contact.send": { en: "Send Message", ms: "Hantar Mesej" },
   "contact.sent": { en: "Message sent! We'll be in touch.", ms: "Mesej dihantar! Kami akan menghubungi anda." },
   "contact.directTitle": { en: "Get in Touch Directly", ms: "Hubungi Kami Secara Langsung" },
@@ -168,16 +168,16 @@ const translations: Record<string, Record<Language, string>> = {
     ms: "Mencapai pematuhan pelesenan 100% dalam 3 bulan. Pelanggan berjaya menyertai 5 tender utama yang sebelum ini berisiko.",
   },
   "cases.2.challenge": {
-    en: "An OGSE firm needed to form a strategic joint venture for the Sabah regional mandated tender threshold but lacked the expertise to negotiate optimal terms.",
-    ms: "Sebuah firma OGSE perlu membentuk usaha sama strategik untuk ambang tender mandat wilayah Sabah tetapi tidak mempunyai kepakaran untuk merundingkan terma optimum.",
+    en: "An OGSE firm needed to form a strategic partnership to meet a tender requirement but lacked the expertise to negotiate optimal terms.",
+    ms: "Sebuah firma OGSE perlu membentuk perkongsian strategik untuk memenuhi keperluan tender tetapi tidak mempunyai kepakaran untuk merundingkan terma optimum.",
   },
   "cases.2.solution": {
-    en: "Our advisory team structured the JV framework, identified ideal partners, and managed the negotiation process end-to-end.",
-    ms: "Pasukan nasihat kami menyusun rangka kerja JV, mengenal pasti rakan kongsi ideal, dan menguruskan proses rundingan dari awal hingga akhir.",
+    en: "Our advisory team structured the partnership framework, identified ideal partners, and managed the negotiation process end-to-end.",
+    ms: "Pasukan nasihat kami menyusun rangka kerja perkongsian, mengenal pasti rakan kongsi ideal, dan menguruskan proses rundingan dari awal hingga akhir.",
   },
   "cases.2.result": {
-    en: "Successfully formed a risk-balanced JV that secured a RM50M contract within the first year of operations.",
-    ms: "Berjaya membentuk JV seimbang risiko yang memperoleh kontrak RM50J dalam tahun pertama operasi.",
+    en: "Successfully formed a risk-balanced partnership that secured a RM50M contract within the first year of operations.",
+    ms: "Berjaya membentuk perkongsian seimbang risiko yang memperoleh kontrak RM50J dalam tahun pertama operasi.",
   },
   "cases.3.challenge": {
     en: "A Malaysian OGSE company wanted to expand into the Middle East but faced complex vendor registration requirements and unfamiliar regulatory landscapes.",
@@ -218,16 +218,16 @@ const translations: Record<string, Record<Language, string>> = {
   "chat.placeholder": { en: "Type your message...", ms: "Taip mesej anda..." },
   "chat.assistant": { en: "Elevate Nexus Assistant", ms: "Pembantu Elevate Nexus" },
   "chat.defaultReply": {
-    en: "Thanks for your message! Our team will get back to you shortly. For immediate assistance, please contact us at farizzulsarifin@elevatenxs.com.",
-    ms: "Terima kasih atas mesej anda! Pasukan kami akan menghubungi anda tidak lama lagi. Untuk bantuan segera, sila hubungi kami di farizzulsarifin@elevatenxs.com.",
+    en: "Thanks for your message! Our team will get back to you shortly. For immediate assistance, please contact our Customer Support at info@elevatenxs.com.",
+    ms: "Terima kasih atas mesej anda! Pasukan kami akan menghubungi anda tidak lama lagi. Untuk bantuan segera, sila hubungi Sokongan Pelanggan kami di info@elevatenxs.com.",
   },
   "chat.servicesReply": {
     en: "We offer three core services: Licensing Retainer, Strategic Partnership Advisory, and Middle East & International Market Expansion. Would you like to learn more about any of these?",
     ms: "Kami menawarkan tiga perkhidmatan teras: Retainer Pelesenan, Nasihat Perkongsian Strategik, dan Pengembangan Pasaran Timur Tengah & Antarabangsa. Ingin tahu lebih lanjut?",
   },
   "chat.contactReply": {
-    en: "You can reach us at farizzulsarifin@elevatenxs.com or khairulanwar@elevatenxs.com. You can also fill out our contact form!",
-    ms: "Anda boleh menghubungi kami di farizzulsarifin@elevatenxs.com atau khairulanwar@elevatenxs.com. Anda juga boleh mengisi borang hubungi kami!",
+    en: "You can reach our Customer Support at info@elevatenxs.com. You can also fill out our contact form!",
+    ms: "Anda boleh menghubungi Sokongan Pelanggan kami di info@elevatenxs.com. Anda juga boleh mengisi borang hubungi kami!",
   },
   "chat.consultReply": {
     en: "We'd love to schedule a free consultation! Please visit our Contact page or share your email and we'll reach out.",

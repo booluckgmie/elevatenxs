@@ -4,7 +4,7 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { motion } from "framer-motion";
-import { Mail, Phone, Send, CheckCircle, User, Building, MessageSquare } from "lucide-react";
+import { Mail, Send, CheckCircle, User, Building, MessageSquare } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
 
 const Contact = () => {
@@ -238,7 +238,7 @@ const Contact = () => {
                 {t("contact.directTitle")}
               </h3>
               <div className="space-y-6">
-                {/* Farizzul */}
+                {/* Customer Support */}
                 <motion.div
                   initial={{ opacity: 0, x: 10 }}
                   whileInView={{ opacity: 1, x: 0 }}
@@ -246,53 +246,15 @@ const Contact = () => {
                   transition={{ delay: 0.2 }}
                   className="group/person p-4 rounded-xl hover:bg-accent/5 transition-all duration-300"
                 >
-                  <p className="font-semibold text-foreground mb-2 group-hover/person:text-accent transition-colors duration-300">Farizzul</p>
+                  <p className="font-semibold text-foreground mb-2 group-hover/person:text-accent transition-colors duration-300">{t("contact.customerSupport")}</p>
                   <a 
-                    href="tel:+60138444812" 
-                    className="flex items-center gap-2 text-sm text-muted-foreground hover:text-accent transition-colors mb-1 group/link"
-                  >
-                    <div className="h-8 w-8 rounded-full bg-accent/10 flex items-center justify-center group-hover/link:scale-110 group-hover/link:bg-accent/20 transition-all duration-300">
-                      <Phone className="h-4 w-4 text-accent group-hover/link:scale-125 transition-transform duration-300" />
-                    </div>
-                    <span className="group-hover/link:translate-x-1 transition-transform duration-300">013-844 4812</span>
-                  </a>
-                  <a 
-                    href="mailto:farizzulsarifin@elevatenxs.com" 
+                    href="mailto:info@elevatenxs.com" 
                     className="flex items-center gap-2 text-sm text-muted-foreground hover:text-accent transition-colors group/link"
                   >
                     <div className="h-8 w-8 rounded-full bg-accent/10 flex items-center justify-center group-hover/link:scale-110 group-hover/link:bg-accent/20 transition-all duration-300">
                       <Mail className="h-4 w-4 text-accent group-hover/link:scale-125 transition-transform duration-300" />
                     </div>
-                    <span className="group-hover/link:translate-x-1 transition-transform duration-300">farizzulsarifin@elevatenxs.com</span>
-                  </a>
-                </motion.div>
-
-                {/* Khairulanwar */}
-                <motion.div
-                  initial={{ opacity: 0, x: 10 }}
-                  whileInView={{ opacity: 1, x: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ delay: 0.3 }}
-                  className="group/person p-4 rounded-xl hover:bg-accent/5 transition-all duration-300"
-                >
-                  <p className="font-semibold text-foreground mb-2 group-hover/person:text-accent transition-colors duration-300">Khairulanwar</p>
-                  <a 
-                    href="tel:+60135135617" 
-                    className="flex items-center gap-2 text-sm text-muted-foreground hover:text-accent transition-colors mb-1 group/link"
-                  >
-                    <div className="h-8 w-8 rounded-full bg-accent/10 flex items-center justify-center group-hover/link:scale-110 group-hover/link:bg-accent/20 transition-all duration-300">
-                      <Phone className="h-4 w-4 text-accent group-hover/link:scale-125 transition-transform duration-300" />
-                    </div>
-                    <span className="group-hover/link:translate-x-1 transition-transform duration-300">013-513 5617</span>
-                  </a>
-                  <a 
-                    href="mailto:khairulanwar@elevatenxs.com" 
-                    className="flex items-center gap-2 text-sm text-muted-foreground hover:text-accent transition-colors group/link"
-                  >
-                    <div className="h-8 w-8 rounded-full bg-accent/10 flex items-center justify-center group-hover/link:scale-110 group-hover/link:bg-accent/20 transition-all duration-300">
-                      <Mail className="h-4 w-4 text-accent group-hover/link:scale-125 transition-transform duration-300" />
-                    </div>
-                    <span className="group-hover/link:translate-x-1 transition-transform duration-300">khairulanwar@elevatenxs.com</span>
+                    <span className="group-hover/link:translate-x-1 transition-transform duration-300">info@elevatenxs.com</span>
                   </a>
                 </motion.div>
               </div>
